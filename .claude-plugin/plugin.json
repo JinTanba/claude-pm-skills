@@ -1,8 +1,0 @@
-{
-  "name": "claude-pm-skills",
-  "description": "GitHub Projectsベースのプロジェクト管理スキルと開発者日常ワークフロースキル",
-  "version": "1.0.0",
-  "author": {
-    "name": "JinTanba"
-  }
-}
